@@ -2,7 +2,7 @@ _This document describes the deployment of a virtual machine on an ESXi server_
 
 In order to properly manage the ESXi Server 2 tools are essentials:
 
-# VMware vSphere Client
+### VMware vSphere Client
 
 This tool is needed for the administration of the Server and all of the Virtual Machines loaded on it.
 
@@ -17,7 +17,7 @@ In order to use the vSphere Client properly exactly the same version as the serv
 
 The proper client can be downloaded directly from https://37.187.150.136/ clicking on Download vSphere Client (you must accept the unknown SSL certificates)
 
-# VMware vCenter Converter Standalone Client
+### VMware vCenter Converter Standalone Client
 
 This tool is needed to upload existing VM to the server.
 
@@ -38,9 +38,9 @@ In order to upload a VM and beeing able to manage it from the vSphere client rem
 
 The upload workflow of the converter will ask you for which version use. pay attention.
 
-# How to assign a Failover IP to a Virtual Machine
+### How to assign a Failover IP to a Virtual Machine
  
-## Step 1 - Generate a virtual MAC address and assign it to a VM
+#### Step 1 - Generate a virtual MAC address and assign it to a VM
 
 In order to be able to assign an IP address to a server a MAC address must be associated to that IP.
  
@@ -55,7 +55,7 @@ Once the Virtual MAC is generated it must be assigned to the Virtual Network Int
 4. Paste the exadecimal MAC address in the text field
 5. Press OK and restart the VM.
  
-## Step 2 - Assign the IP to the VM
+#### Step 2 - Assign the IP to the VM
 After having assigned the right MAC address to the VM is now the time to assign the IP to that network Interface.
 If the VM has Linux as OS this can be done dealing with the interface configurations files.
  
